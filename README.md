@@ -18,18 +18,26 @@
 
 **Deep in innovation mode** – *Building production-grade software as a non-engineer. Shipping real products with AI-powered development tools at sports tech scale.*
 
+## Recent Personal Wins
+
+✅ Submitted first app to the Apple App Store 
+✅ Launched Dizplai's first direct-to-consumer sports fan engagement platform to production, reaching active users across 72 countries with an 82% engagement rate
+✅ Shipped a product feature that improved poll-to-poll voting retention from 12% to 94% within two weeks.
+✅ Complete Next.js dashboard with real-time polling  
+✅ 99.8% cost reduction in podcast production  
+✅ Docker-based backend with Deepgram + Claude integration  
+✅ AI suggestion endpoints for contextual polls/quizzes  
+✅ Native iOS app built in Swift/SwiftUI pulling live café data
+
 ---
 
 ## Completed Projects
 
 - 🎙️ **[AI Podcast Automation](https://github.com/pearsonpro99-sipster/sporttech-aipodcast-automation)** – Automated sports tech podcast generation with 99.8% cost reduction vs traditional production
 - 🗳️ **AI Engagement Engine** – Real-time poll generation and sentiment analysis for live sports broadcasts (sub-2s latency)
-
-**Personal Projects**
-
 - ☕ **Sipster** – Native iOS app for discovering independent coffee shops. Tinder-style swipe interface, 200+ chain filter, running-distance modes. Built in Swift/SwiftUI with Firebase & Google Places API. 
 - 🎾 **Padel Scoring App** – Real-time match scoring and tournament management for padel tennis - never forget the score again! *Submitted to the Apple App Store* ✅ https://apps.apple.com/gb/app/tapel/id6758989322
-  
+- 📈 **Real Time Engagement Data Dashboard** – Real-time client facing dashboard tracking all key engagement metrics for our clients; new vs returning users, session length, average engagement time, user location to inform clients of product success and use data to make more informed product decisions internally. 
 
 ---
 
@@ -49,7 +57,7 @@
 
 💡 **AI as Force Multiplier** – Rapid prototyping that demonstrates technical feasibility AND business value  
 📈 **Cost Savings → Revenue Generation** – Transform efficiency tools into scalable, client-facing products  
-🎯 **Human Oversight + AI Scale** – Maintain content quality while reducing operational workload  
+🎯 **Human Oversight + AI Scale** – Crticial thinking even more crucial now as a PM with reduced barriers to entry with AI
 ⚡ **Ship Fast, Validate Faster** – Build end-to-end solutions aligned with company OKRs  
 🔄 **On-Demand → Automated** – Start with manual systems, enhance with automation once proven
 
@@ -57,21 +65,9 @@
 
 ## About Dizplai
 
-Beyond our core graphics package, we build innovative experiences that supplement live sports broadcasts, helping rights holders capture first-party fan data and drive engagement. Our comprehensive content library includes social data, official feeds, performance metrics, and sentiment analysis—all exposed via APIs.
+Beyond our core graphics package, we build innovative experiences that supplement live sports broadcasts, helping rights holders capture first-party fan data and drive engagement. Our comprehensive content library includes social data, official feeds, performance metrics, and sentiment analysis—all exposed via APIs. Alongisde our highly engaging experiences of polls, quizzes, predictors and fantasy gaming products.
 
 **Mission:** Own fan relationships, don't rent them from third-party platforms.
-
----
-
-## Recent Wins
-
-✅ Submitted first app to the Apple App Store  
-✅ Sub-2-second latency AI content generation pipeline  
-✅ Complete Next.js dashboard with real-time polling  
-✅ 99.8% cost reduction in podcast production  
-✅ Docker-based backend with Deepgram + Claude integration  
-✅ AI suggestion endpoints for contextual polls/quizzes  
-✅ Native iOS app built in Swift/SwiftUI pulling live café data
 
 ---
 
